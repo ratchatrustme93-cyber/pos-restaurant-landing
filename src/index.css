@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ===================================================================
+   Restaurant landing page — design tokens (bright/friendly theme —
+   overrides the workspace's default Monokai Pro dark theme for this
+   project specifically, to match pos-restaurant/frontend)
+   พื้นครีมสว่าง + accent อบอุ่นสดใส ใช้แบบ: bg-base, text-ink, text-green, bg-surface ...
+   =================================================================== */
+@theme {
+  --color-base:    #FFF8F0;
+  --color-surface: #FFFFFF;
+  --color-surface2:#FDECD8;
+  --color-ink:     #3A2E27;
+  --color-muted:   #7A6A5D;
+  --color-line:    #EADFD1;
+
+  --color-green:  #3FA66B;
+  --color-pink:   #E8546B;
+  --color-yellow: #F5A623;
+  --color-cyan:   #2AA9C7;
+  --color-purple: #8E6FB5;
+  --color-orange: #FF7A45;
+
+  --font-display: 'IBM Plex Sans Thai', 'Noto Sans Thai', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Thai', 'Noto Sans Thai', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
