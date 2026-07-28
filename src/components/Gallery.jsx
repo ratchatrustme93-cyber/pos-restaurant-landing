@@ -6,7 +6,7 @@ const PHOTOS = [null, null, null, null, null, null]
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="gallery" className="mx-auto max-w-6xl px-6 py-20 scroll-mt-20">
       <Reveal>
         <h2 className="font-display text-3xl font-bold text-center mb-2">แกลเลอรี</h2>
       </Reveal>

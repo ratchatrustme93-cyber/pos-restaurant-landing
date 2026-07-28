@@ -15,8 +15,9 @@ export default function Nav() {
         </a>
         <nav className="hidden sm:flex items-center gap-6 text-sm text-muted">
           {LINKS.map((l) => (
-            <a key={l.href} href={l.href} className="hover:text-ink transition">
+            <a key={l.href} href={l.href} className="group relative py-1 hover:text-ink transition-colors">
               {l.label}
+              <span className="absolute left-0 -bottom-0.5 h-0.5 w-full origin-left scale-x-0 bg-orange transition-transform duration-300 ease-out group-hover:scale-x-100" />
             </a>
           ))}
         </nav>

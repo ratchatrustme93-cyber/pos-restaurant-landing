@@ -19,7 +19,7 @@ export default function FeaturedMenu() {
     .slice(0, 8)
 
   return (
-    <section id="menu" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="menu" className="mx-auto max-w-6xl px-6 py-20 scroll-mt-20">
       <Reveal>
         <h2 className="font-display text-3xl font-bold text-center mb-2">เมนูเด่น</h2>
       </Reveal>

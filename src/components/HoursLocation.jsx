@@ -4,7 +4,7 @@ import Reveal from './Reveal'
 
 export default function HoursLocation() {
   return (
-    <section id="hours" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="hours" className="mx-auto max-w-6xl px-6 py-20 scroll-mt-20">
       <div className="grid md:grid-cols-2 gap-8">
         <Reveal className="bg-surface rounded-xl p-6 space-y-4">
           <h3 className="font-display text-xl font-bold flex items-center gap-2">
